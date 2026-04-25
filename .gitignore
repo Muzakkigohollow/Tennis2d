@@ -1,0 +1,15 @@
+
+.agent/
+
+# Node.js
+tennis_game_server/node_modules/
+tennis_game_server/.env
+
+# Flutter / Dart
+# (Flutter typically has its own .gitignore in its directory, but we can catch strays)
+build/
+.dart_tool/
+
+# OS generated files
+.DS_Store
+Thumbs.db
